@@ -4,8 +4,8 @@
 # placeholders until the first release runs — do not edit them by hand.
 environment: staging
 image:
-  tag: v0.1.1
-  digest: "sha256:e63622ea31e4b28d2463ac66d707ea67689e03bafbb062495c34aa326b2679e3"
+  tag: v1.0.1
+  digest: "sha256:14fb7f7b7d9b348c154a853286e0d940aa3ab28313ef88396359e9a208139187"
 source:
   repository: mustapha-smail-org/data-ingestion
-  commit: "86638d68d693efc960eedf570c29582da80c52d7"
+  commit: "108218da50b17eb91ca4231f00e16505073843aa"
