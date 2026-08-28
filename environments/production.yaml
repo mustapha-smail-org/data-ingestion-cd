@@ -4,8 +4,8 @@
 # production promotion — do not edit them directly on main without review.
 environment: production
 image:
-  tag: v0.1.1
-  digest: "sha256:e63622ea31e4b28d2463ac66d707ea67689e03bafbb062495c34aa326b2679e3"
+  tag: v1.0.2
+  digest: "sha256:aad0bd0cac6ce1e0025e05e9d7deafc052c62170c913b339951fdd379ae5a892"
 source:
   repository: mustapha-smail-org/data-ingestion
-  commit: "86638d68d693efc960eedf570c29582da80c52d7"
+  commit: "5a7549e87ba4b5d4627d0e3243edfb91310f7fc9"
