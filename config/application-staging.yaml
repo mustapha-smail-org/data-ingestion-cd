@@ -20,6 +20,7 @@ app:
 
     topic:
       events: "%%SECRET:KAFKA_EVENTS_TOPIC%%"
+      ingestion-runs: citypulse-hpr.ingestion-runs.v1
 
     schema-registry:
       url: "%%SECRET:SCHEMA_REGISTRY_URL%%"
